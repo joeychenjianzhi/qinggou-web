@@ -22,9 +22,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download web-2026.11.30 --repo "$GITHUB_REPOSITORY" --pattern qinggou-web-2026.11.30.zip
+          gh release download web-2026.11.30-r3 --repo "$GITHUB_REPOSITORY" --pattern qinggou-web-2026.11.30-r3.zip
           sha256sum -c submission.sha256
-          unzip -q qinggou-web-2026.11.30.zip -d site
+          unzip -q qinggou-web-2026.11.30-r3.zip -d site
           test -s site/index.html
           test -s site/index.pck
           test -s site/index.service.worker.js
